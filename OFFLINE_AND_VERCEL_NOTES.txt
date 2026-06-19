@@ -1,0 +1,10 @@
+MathQuest PWA/Vercel notes
+
+Use the mathquest folder as the Vercel root directory.
+Build command: npm run build
+Output directory: dist
+Install command: npm install
+
+Offline support uses vite-plugin-pwa. Open the app online once first so Android/Chrome can cache the built files. After that, the app shell and built-in question banks should reopen offline. New Vercel deployments can auto-update after the app is reopened online.
+
+Added more questions to every quiz area. Each quiz still serves 10 questions at a time; the larger pools just make repeats less likely.
